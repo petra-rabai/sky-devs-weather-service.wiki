@@ -84,3 +84,10 @@
 ✅ Framework: [Next.js](https://nextjs.org/) (for SSR & SEO)
 
 ✅ UI Library: [TailwindCSS](https://tailwindcss.com/)
+***
+🔹 Future C# Implementation (Alternative Stack)
+
+* Backend: ASP.NET Core 
+* Database: PostgreSQL (same as TypeScript version) 
+* ORM: Entity Framework Core 
+* Caching: Redis (same as TypeScript version) 
