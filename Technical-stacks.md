@@ -1,4 +1,4 @@
-🌐 Backend (TypeScript)
+# 🌐 Backend (TypeScript)
 
 ✅ Framework: [NestJS](https://nestjs.com/) (built on Express/Fastify)
 * TypeScript-native, modular, and scalable. 
@@ -10,7 +10,7 @@
 ✅ API Documentation: Swagger (NestJS OpenAPI)
 * Automatically generates API docs.
 ***
-🗄️ Database & Storage
+# 🗄️ Database & Storage
 
 ✅ Primary Database: [PostgreSQL](https://www.postgresql.org/)
 * Open-source, relational, scalable, and supports JSON. 
@@ -25,7 +25,7 @@
 * [MinIO](https://min.io/) (Self-hosted alternative to AWS S3).
 
 ***
-📡 API & Communication 
+# 📡 API & Communication 
 
 ✅ External Weather API: [WeatherAPI.com (Free Version)](https://www.weatherapi.com/)
 * Provides current weather, forecast, and historical data. 
@@ -43,7 +43,7 @@
 * Internally fetch data from WeatherAPI.com and return a cleaned response.
 
 ***
-⚡ Performance & Security
+# ⚡ Performance & Security
 
 ✅ Rate Limiting: [Express-Rate-Limit](https://www.npmjs.com/package/express-rate-limit)
 
@@ -52,7 +52,7 @@
 ✅ Authentication: API Key-based authentication (or JWT if needed).
 
 ***
-🧪 Testing & QA
+# 🧪 Testing & QA
 
 ✅ Unit Testing: [Jest](https://jestjs.io/)
 
@@ -63,14 +63,14 @@
 ✅ E2e Testing: [Playwright](https://playwright.dev/)
 
 ***
-📊 Monitoring & Logging
+# 📊 Monitoring & Logging
 
 ✅ Monitoring: [Prometheus](https://prometheus.io/) + [Grafana](https://grafana.com/)
 
 ✅ Logging: [Winston](https://www.npmjs.com/package/winston)
 
 ***
-🚀 Deployment & DevOps
+# 🚀 Deployment & DevOps
 
 ✅ Containerization: [Docker](https://www.docker.com/)
 
@@ -79,13 +79,13 @@
 ✅ CI/CD: [GitHub Actions](https://github.com/features/actions) (free for open-source).
 
 ***
-🌍 Frontend (Optional, If Needed Later)
+# 🌍 Frontend (Optional, If Needed Later)
 
 ✅ Framework: [Next.js](https://nextjs.org/) (for SSR & SEO)
 
 ✅ UI Library: [TailwindCSS](https://tailwindcss.com/)
 ***
-🔹 Future C# Implementation (Alternative Stack)
+# 🔹 Future C# Implementation (Alternative Stack)
 
 * Backend: ASP.NET Core 
 * Database: PostgreSQL (same as TypeScript version) 
