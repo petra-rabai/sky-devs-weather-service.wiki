@@ -1,3 +1,9 @@
+# 🌍 Frontend
+
+✅ Framework: [Next.js](https://nextjs.org/) (for SSR & SEO)
+
+✅ UI Library: [TailwindCSS](https://tailwindcss.com/)
+***
 # 🌐 Backend (TypeScript)
 
 ✅ Framework: [NestJS](https://nestjs.com/) (built on Express/Fastify)
@@ -78,12 +84,6 @@
 
 ✅ CI/CD: [GitHub Actions](https://github.com/features/actions) (free for open-source).
 
-***
-# 🌍 Frontend (Optional, If Needed Later)
-
-✅ Framework: [Next.js](https://nextjs.org/) (for SSR & SEO)
-
-✅ UI Library: [TailwindCSS](https://tailwindcss.com/)
 ***
 # 🔹 Future C# Implementation (Alternative Stack)
 
